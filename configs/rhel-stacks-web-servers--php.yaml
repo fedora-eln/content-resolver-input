@@ -26,13 +26,11 @@ data:
     - php-opcache
     - php-pdo
     - php-pgsql
-    - php-pear
     - php-pecl-zip
     - php-process
     - php-snmp
     - php-soap
     - php-xml
-    - php-pear
     - php-pecl-apcu
     - php-pecl-apcu-devel
     - php-pecl-xdebug3
@@ -40,4 +38,3 @@ data:
     - php-pecl-redis6
   labels:
     - eln
-    - c10s
