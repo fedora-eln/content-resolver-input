@@ -36,7 +36,6 @@ data:
       - glibc
       - hostname
       - initscripts-rename-device
-      # insights-client
       - intel-gpu-firmware
       - iproute
       - iproute-tc
@@ -66,7 +65,7 @@ data:
       - python3-libselinux
       # redhat-cloud-client-configuration
       - redhat-release
-      # rhc
+      - rhc
       - rootfiles
       - rpm
       - rpm-plugin-audit

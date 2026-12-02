@@ -13,19 +13,6 @@ data:
     - virt-who
     - yggdrasil
   package_placeholders:
-    - srpm_name: insights-client
-      rpms:
-        - rpm_name: insights-client
-          description: insights-client
-          dependencies:
-            - coreutils
-            - gpg
-            - pciutils
-            - policycoreutils-python-utils
-            - python3-pyyaml
-            - python3-requests
-            - systemd
-            - tar
     - srpm_name: rhc-worker-playbook
       rpms:
         - rpm_name: rhc-worker-playbook
