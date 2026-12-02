@@ -64,7 +64,6 @@ data:
       - hostname
       - hyperv-daemons
       - initscripts-rename-device
-      # insights-client
       - intel-gpu-firmware
       - iproute
       - iproute-tc
@@ -119,7 +118,7 @@ data:
       - realmd
       - redhat-release
       # redhat-release-eula
-      # rhc
+      - rhc
       - rng-tools
       - rootfiles
       - rpm
@@ -223,7 +222,6 @@ data:
       - hostname
       - hyperv-daemons
       - initscripts-rename-device
-      # insights-client
       - intel-gpu-firmware
       - iproute
       - iproute-tc
@@ -282,7 +280,7 @@ data:
       - realmd
       - redhat-release
       # redhat-release-eula
-      # rhc
+      - rhc
       - rng-tools
       - rootfiles
       - rpm

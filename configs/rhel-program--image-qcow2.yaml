@@ -33,7 +33,6 @@ data:
     - grubby
     - hostname
     - initscripts-rename-device
-    # insights-client
     - intel-gpu-firmware
     - iproute
     - iproute-tc
@@ -67,7 +66,7 @@ data:
     - qemu-guest-agent
     - redhat-release
     # redhat-release-eula
-    # rhc
+    - rhc
     - rootfiles
     - rpm
     - rpm-plugin-audit

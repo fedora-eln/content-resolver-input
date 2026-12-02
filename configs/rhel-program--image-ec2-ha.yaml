@@ -40,7 +40,6 @@ data:
       - grubby
       - hostname
       - initscripts-rename-device
-      # insights-client
       - intel-gpu-firmware
       - iproute
       - iproute-tc
@@ -75,7 +74,7 @@ data:
       - python3-libselinux
       - redhat-release
       # redhat-release-eula
-      # rhc
+      - rhc
       - rootfiles
       - rpm
       - rpm-plugin-audit
