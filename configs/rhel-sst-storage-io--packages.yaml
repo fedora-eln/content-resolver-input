@@ -27,10 +27,6 @@ data:
     - targetcli
     # iscsi
     - iscsi-initiator-utils
-    - iscsi-initiator-utils-iscsiuio
-    - isns-utils
-    - isns-utils-libs
-    - python3-iscsi-initiator-utils
     # fcoe offload
     - fcoe-utils
     # nvme

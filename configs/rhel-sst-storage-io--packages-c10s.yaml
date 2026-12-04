@@ -1,0 +1,14 @@
+document: feedback-pipeline-workload
+version: 1
+data:
+  name: Storage IO Deprecated
+  description: SST Storage-IO Deprecated Packages
+  maintainer: rhel-sst-storage-io
+  packages:
+    # iscsi
+    - iscsi-initiator-utils-iscsiuio
+    - isns-utils
+    - isns-utils-libs
+    - python3-iscsi-initiator-utils
+  labels:
+    - c10s
