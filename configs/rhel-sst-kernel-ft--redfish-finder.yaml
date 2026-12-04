@@ -8,6 +8,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   # package is noarch, but is only useful on and shipped for X86 and ARM
   arch_packages:
     x86_64:

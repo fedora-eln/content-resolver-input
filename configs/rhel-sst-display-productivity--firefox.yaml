@@ -21,3 +21,4 @@ data:
     # versions with ELN's compiler flags before the next ESR.
     - eln
     - c10s
+    - c11s

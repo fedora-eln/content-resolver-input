@@ -13,6 +13,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   package_placeholders:
     # Extensions no longer packaged in Fedora
     - srpm_name: gnome-shell-extensions

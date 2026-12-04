@@ -32,3 +32,4 @@ data:
     - modulemd-tools
   labels:
     - eln
+    - c11s

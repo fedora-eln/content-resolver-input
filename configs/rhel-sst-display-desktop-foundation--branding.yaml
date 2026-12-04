@@ -8,6 +8,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   package_placeholders:
     - srpm_name: redhat-bookmarks
       build_dependencies: []

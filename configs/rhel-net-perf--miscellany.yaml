@@ -17,3 +17,4 @@ data:
       - memtest86+
   labels:
     - eln
+    - c11s

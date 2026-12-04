@@ -14,3 +14,4 @@ data:
     - mecab-ipadic-EUCJP
   labels:
     - eln
+    - c11s

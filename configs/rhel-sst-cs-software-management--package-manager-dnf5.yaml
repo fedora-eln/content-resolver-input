@@ -31,3 +31,4 @@ data:
     - scl-utils
   labels:
     - eln
+    - c11s

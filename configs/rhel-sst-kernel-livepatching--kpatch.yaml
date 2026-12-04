@@ -5,9 +5,10 @@ data:
   description: Dynamic kernel patch manager
   maintainer: rhel-sst-kernel-livepatching
   packages: []
-  labels: # <-- Please leave
-    - eln #     this unchanged.
+  labels:
+    - eln
     - c10s
+    - c11s
   package_placeholders:
     # kpatch is a RHEL-only package
     - srpm_name: kpatch

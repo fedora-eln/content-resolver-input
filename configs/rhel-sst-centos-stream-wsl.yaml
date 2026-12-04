@@ -8,3 +8,4 @@ data:
     - wsl-setup
   labels:
     - eln
+    - c11s

@@ -39,3 +39,4 @@ data:
     - python3.15-freethreading-tkinter
   labels:
     - eln
+    - c11s

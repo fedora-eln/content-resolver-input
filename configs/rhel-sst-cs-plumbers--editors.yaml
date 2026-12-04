@@ -12,3 +12,4 @@ data:
     - emacs-auctex
   labels:
     - eln
+    - c11s

@@ -8,3 +8,4 @@ data:
     - kmscon
   labels:
     - eln
+    - c11s
