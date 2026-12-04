@@ -31,6 +31,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   ### OPTIONAL FIELDS ###
 
   # Packages to be flagged as unwanted

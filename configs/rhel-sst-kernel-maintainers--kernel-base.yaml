@@ -48,6 +48,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   arch_packages:
     s390x:
       - kernel-zfcpdump

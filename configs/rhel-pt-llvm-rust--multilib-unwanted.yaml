@@ -8,3 +8,4 @@ data:
     - multilib-rpm-config
   labels:
     - eln
+    - c11s

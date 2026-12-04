@@ -10,3 +10,4 @@ data:
     - babeltrace2
   labels:
     - eln
+    - c11s

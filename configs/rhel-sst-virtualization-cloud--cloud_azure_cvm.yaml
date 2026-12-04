@@ -14,3 +14,4 @@ data:
       - cvm-reseal
   labels:
     - eln
+    - c11s

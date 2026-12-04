@@ -18,3 +18,4 @@ data:
     - libkcapi
   labels:
     - eln
+    - c11s

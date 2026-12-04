@@ -27,3 +27,4 @@ data:
     - python-sphinx_rtd_theme
   labels:
     - eln
+    - c11s

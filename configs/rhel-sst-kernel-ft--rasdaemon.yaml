@@ -5,9 +5,10 @@ data:
   description: Utility to receive RAS error tracings
   maintainer: rhel-sst-kernel-ft
   packages: []
-  labels: # <-- Please leave
-    - eln #     this unchanged.
+  labels:
+    - eln
     - c10s
+    - c11s
   # (Only include the following section if you have arch-specific packages.)
   #   arch_packages:
   #       x86_64:                    # <-- Architecture

@@ -13,3 +13,4 @@ data:
     - rpm-devel
   labels:
     - eln
+    - c11s

@@ -10,6 +10,7 @@ data:
   labels:
     - eln
     - c10s
+    - c11s
   arch_packages:
     x86_64:
       - azure-vm-utils

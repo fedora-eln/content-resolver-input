@@ -38,3 +38,4 @@ data:
     - php-pecl-redis6
   labels:
     - eln
+    - c11s
