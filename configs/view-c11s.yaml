@@ -1,0 +1,12 @@
+---
+document: feedback-pipeline-compose-view
+version: 1
+data:
+  name: CentOS Stream 11 Package Set
+  description: CentOS Stream 11 Package Set.
+  maintainer: tdawson
+  labels:
+  - c11s
+  repository: repository-c11s
+
+  buildroot_strategy: root_logs
