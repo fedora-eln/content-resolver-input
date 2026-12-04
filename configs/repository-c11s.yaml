@@ -1,0 +1,75 @@
+---
+document: feedback-pipeline-repository
+version: 2
+data:
+  name: CentOS Stream 11
+  description: CentOS Stream 11
+  maintainer: tdawson
+  source:
+    repos:
+      BaseOS:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/BaseOS/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        priority: 1
+      AppStream:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/AppStream/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        priority: 1
+      CRB:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/CRB/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        priority: 1
+      HA:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/HighAvailability/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        priority: 2
+      NFV:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/NFV/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        limit_arches:
+          - aarch64
+          - x86_64
+        priority: 2
+      RT:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/RT/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        limit_arches:
+          - aarch64
+          - x86_64
+        priority: 2
+      SAP:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/SAP/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        limit_arches:
+          - ppc64le
+          - s390x
+          - x86_64
+        priority: 2
+      SAPHANA:
+        baseurl: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/SAPHANA/$basearch/os/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        limit_arches:
+          - ppc64le
+          - x86_64
+        priority: 2
+      c11s-build:
+        baseurl: https://kojihub.stream.centos.org/kojifiles/repos/c11s-build/latest/$basearch/
+        koji_api_url: https://kojihub.stream.centos.org/kojihub
+        koji_files_url: https://kojihub.stream.centos.org/kojifiles
+        priority: 3
+    releasever: "11"
+    architectures:
+      - aarch64
+      - ppc64le
+      - s390x
+      - x86_64
+    composeinfo: https://composes.stream.centos.org/stream-11/development/latest-CentOS-Stream-11/compose/metadata/composeinfo.json
+    base_buildroot_override: ['bash', 'bzip2', 'coreutils', 'cpio', 'diffutils', 'findutils', 'gawk', 'glibc-minimal-langpack', 'grep', 'gzip', 'info', 'make', 'patch', 'redhat-rpm-config', 'rpmautospec', 'rpm-build', 'sed', 'shadow-utils', 'tar', 'unzip', 'util-linux', 'which', 'xz']
