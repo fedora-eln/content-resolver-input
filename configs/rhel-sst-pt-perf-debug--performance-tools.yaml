@@ -33,6 +33,7 @@ data:
     - yama-ptrace-enable
   labels:
     - eln
+    - c11s
   # dyninst and papi aren't supported on s390x
   arch_packages:
     aarch64:

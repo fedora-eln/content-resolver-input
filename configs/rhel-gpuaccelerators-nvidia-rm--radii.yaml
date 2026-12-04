@@ -19,3 +19,4 @@ data:
           description: Hardware database for NVIDIA GPU chips
   labels:
     - eln
+    - c11s

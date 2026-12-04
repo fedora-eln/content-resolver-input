@@ -6,6 +6,7 @@ data:
   maintainer: rhel-sst-cockpit
   labels:
     - eln
+    - c11s
   packages:
     # meta-package for the basic stuff (web server, bridge, core pages)
     - cockpit

@@ -115,6 +115,7 @@ data:
     - python3-pcp
   labels:
     - eln
+    - c11s
   arch_packages:
     aarch64:
       - pcp-pmda-bpf

@@ -76,3 +76,4 @@ data:
       - tboot
   labels:
     - eln
+    - c11s

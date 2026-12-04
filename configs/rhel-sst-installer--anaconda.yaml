@@ -6,6 +6,7 @@ data:
   maintainer: rhel-sst-installer
   labels:
     - eln
+    - c11s
   packages:
     - anaconda
     - anaconda-webui

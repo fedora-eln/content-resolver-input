@@ -8,6 +8,7 @@ data:
   labels:
     - eln-candidate
     - eln
+    - c11s
   packages:
     - gtk3-immodule-xim
     - ibus

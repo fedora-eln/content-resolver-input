@@ -8,10 +8,9 @@ data:
   labels:
     - eln
     - c10s
-
+    - c11s
   package_placeholders:
-
-    - srpm_name: ansible-collection-redhat-leapp 
+    - srpm_name: ansible-collection-redhat-leapp
       build_dependencies:
         - ansible-core
       rpms:
@@ -19,4 +18,3 @@ data:
           description: redhat.leapp Ansible collection that handles RHEL upgrades
           dependencies:
             - ansible-core
- 

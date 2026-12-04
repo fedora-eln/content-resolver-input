@@ -6,6 +6,7 @@ data:
   maintainer: bstinson
   labels:
     - eln
+    - c11s
   packages:
     - NetworkManager
     - NetworkManager-tui

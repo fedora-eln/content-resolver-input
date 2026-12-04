@@ -22,3 +22,5 @@ data:
   labels:
     - eln
     # cNs stays on a single ICU version once branched
+
+    - c11s

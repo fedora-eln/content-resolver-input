@@ -18,3 +18,4 @@ data:
     - maven-local-openjdk25
   labels:
     - eln
+    - c11s
