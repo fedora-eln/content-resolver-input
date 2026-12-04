@@ -5,10 +5,7 @@ data:
   description: Data storage software
   maintainer: rhel-net-perf
   packages:
-    - memcached
-    - memcached-selinux
     - rrdtool
     - tinycdb
   labels:
     - eln
-    - c10s
