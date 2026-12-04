@@ -15,7 +15,6 @@ data:
     - mod_ssl
     - mod_proxy_html
     - mod_ldap
-    - mod_session
     - mod_lua
     # Third-party modules:
     - python3-mod_wsgi
