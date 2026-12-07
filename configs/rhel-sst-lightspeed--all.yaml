@@ -24,6 +24,4 @@ data:
           dependencies:
             - selinux-policy-targeted
   labels:
-    - eln
     - c10s
-    - c11s
