@@ -44,6 +44,10 @@ data:
     - maven-reporting-api
     - maven-reporting-impl
     - maven-script-interpreter
+    - maven-shared-incremental
+    - maven-shared-io
+    - maven-verifier
+    - maven-verifier-plugin
     - munge-maven-plugin
     - objectweb-pom
     - os-maven-plugin
