@@ -54,11 +54,9 @@ data:
           description: host-metering
           dependencies:
             - subscription-manager
-            - host-metering-selinux
         - rpm_name: host-metering-selinux
           description: host-metering-selinux
           dependencies:
-            - host-metering
             - selinux-policy
             - selinux-policy-targeted
   labels:
