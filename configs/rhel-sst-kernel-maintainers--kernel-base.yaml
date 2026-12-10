@@ -26,7 +26,9 @@ data:
     - netronome-firmware
     - nvidia-gpu-firmware
     - nxpwireless-firmware
+    - qcom-accel-firmware
     - qcom-firmware
+    - qcom-wwan-firmware
     - realtek-firmware
     - tiwilink-firmware
     - bpftool
