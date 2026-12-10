@@ -48,6 +48,17 @@ data:
           dependencies:
             - selinux-policy
             - selinux-policy-targeted
+    - srpm_name: host-metering
+      rpms:
+        - rpm_name: host-metering
+          description: host-metering
+          dependencies:
+            - subscription-manager
+        - rpm_name: host-metering-selinux
+          description: host-metering-selinux
+          dependencies:
+            - selinux-policy
+            - selinux-policy-targeted
   labels:
     - eln
     - c10s
