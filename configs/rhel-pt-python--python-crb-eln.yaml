@@ -18,6 +18,7 @@ data:
     - python3-flit-core
     - python3-cython
     - python3-sphinx
+    - python-sphinx-doc
     - python3-pytest
     - py3c-devel
     - py3c-doc
