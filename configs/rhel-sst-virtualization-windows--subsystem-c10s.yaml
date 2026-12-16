@@ -1,0 +1,37 @@
+document: feedback-pipeline-workload
+version: 1
+data:
+  name: QEMU guest agent for Windows
+  description: Windows guest agent retained for CentOS Stream 10
+  maintainer: rhel-sst-virtualization-windows
+  packages: []
+  labels:
+    - c10s
+  package_placeholders:
+    - srpm_name: mingw-qemu-ga-win
+      build_dependencies:
+        - libtool
+        - glib2-devel
+        - python3-devel
+        - gettext
+        - gettext-devel
+        - mingw32-gcc
+        - mingw32-gcc-c++
+        - mingw64-gcc
+        - mingw64-gcc-c++
+        - mingw32-glib2
+        - mingw64-glib2
+        - mingw64-headers
+        - mingw32-headers
+        - mingw-w64-tools
+        - msitools
+        - meson
+        - ninja-build
+        - zlib-ng-compat-devel
+      limit_arches:
+        - x86_64
+      rpms:
+        - rpm_name: mingw-qemu-ga-win
+          description: Qemus Guest agent for Windows
+          dependencies:
+            - systemd-units
