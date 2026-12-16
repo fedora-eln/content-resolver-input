@@ -8,5 +8,6 @@ data:
     - insights-client
     - subscription-manager-plugin-ostree
     - yggdrasil-worker-package-manager
+    - yggdrasil
   labels:
     - c10s

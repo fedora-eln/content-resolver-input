@@ -11,7 +11,6 @@ data:
     - subscription-manager-cockpit
     - subscription-manager-rhsm-certificates
     - virt-who
-    - yggdrasil
   package_placeholders:
     - srpm_name: rhc-worker-playbook
       rpms:
