@@ -13,6 +13,8 @@ data:
     - libksba
     - libassuan
     - npth
+    # Uses gnupg2, replaced by openpgpverify which uses sequoia-sqv
+    - gpgverify
     # The kernel Crypto Userspace API is deprecated and will be removed
     # https://fedoraproject.org/wiki/Changes/Disable_CRYPTO_USER_API
     - libkcapi
