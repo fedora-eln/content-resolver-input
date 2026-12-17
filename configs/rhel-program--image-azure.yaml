@@ -33,9 +33,9 @@ data:
       - cloud-utils-growpart
       - cockpit
       - cockpit-bridge
-      - cockpit-packagekit
       - cockpit-storaged
       - cockpit-system
+      - cockpit-updates
       - cockpit-ws
       - coreutils
       - cpio
@@ -190,9 +190,9 @@ data:
       - cloud-utils-growpart
       - cockpit
       - cockpit-bridge
-      - cockpit-packagekit
       - cockpit-storaged
       - cockpit-system
+      - cockpit-updates
       - cockpit-ws
       - coreutils
       - cpio
