@@ -23,6 +23,7 @@ data:
       - ucx-ib
       - ucx-rdmacm
     x86_64:
+      - libpsm2
       - libvma
       - libvma-utils
       - ucx
