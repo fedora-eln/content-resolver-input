@@ -8,7 +8,6 @@ data:
     # infiniband-diags provides libibmad library
     - libibmad
     # Intel abandoned next generation OPA hardware development
-    - libpsm2
     - opa-fmgui
     # Intel/QLogic QIB/PSM hardware had been disabled since RHEL-8.0
     - infinipath-psm
