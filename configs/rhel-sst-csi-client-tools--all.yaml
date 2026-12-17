@@ -58,6 +58,17 @@ data:
           dependencies:
             - selinux-policy
             - selinux-policy-targeted
+    - srpm_name: rhc-advisor-collector
+      rpms:
+        - rpm_name: rhc-advisor-collector
+          description: rhc-advisor-collector
+          dependencies:
+            - rhc
+        - rpm_name: rhc-advisor-collector-selinux
+          description: rhc-advisor-collector-selinux
+          dependencies:
+            - selinux-policy
+            - selinux-policy-targeted
   labels:
     - eln
     - c10s
