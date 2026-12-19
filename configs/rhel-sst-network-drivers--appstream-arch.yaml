@@ -13,6 +13,7 @@ data:
       - ucx-cma
       - ucx-devel
       - ucx-ib
+      - ucx-ib-mlx5
       - ucx-rdmacm
     ppc64le:
       - libvma
@@ -21,6 +22,7 @@ data:
       - ucx-cma
       - ucx-devel
       - ucx-ib
+      - ucx-ib-mlx5
       - ucx-rdmacm
     x86_64:
       - libpsm2
@@ -30,6 +32,7 @@ data:
       - ucx-cma
       - ucx-devel
       - ucx-ib
+      - ucx-ib-mlx5
       - ucx-rdmacm
   labels:
     - eln
