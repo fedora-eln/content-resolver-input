@@ -1,0 +1,26 @@
+document: feedback-pipeline-unwanted
+version: 1
+data:
+  name: MinGW exclusions for RHEL 11
+  description: MinGW packages still needed in CentOS Stream 10 for the Windows guest agent and virt-v2v.
+  maintainer: rhel-sst-virtualization
+  unwanted_source_packages:
+    - mingw-binutils
+    - mingw-crt
+    - mingw-filesystem
+    - mingw-gcc
+    - mingw-gettext
+    - mingw-glib2
+    - mingw-headers
+    - mingw-libffi
+    - mingw-pcre2
+    - mingw-qemu-ga-win
+    - mingw-srvany
+    - mingw-termcap
+    - mingw-w64-tools
+    - mingw-win-iconv
+    - mingw-winpthreads
+    - mingw-zlib
+  labels:
+    - eln
+    - c11s
