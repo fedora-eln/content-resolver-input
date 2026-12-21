@@ -11,11 +11,13 @@ data:
     - c11s
   arch_packages:
     aarch64:
+      - grub-cc
       - grub2-efi-aa64
       - grub2-efi-aa64-cdboot
     ppc64le:
       - grub2-ppc64le
     x86_64:
+      - grub-cc
       - grub2-efi-x64
       - grub2-efi-x64-cdboot
       - grub2-pc
