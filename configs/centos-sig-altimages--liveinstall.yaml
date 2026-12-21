@@ -8,10 +8,12 @@ data:
   arch_packages:
     aarch64:
       - anaconda-live
+      - anaconda-webui-opener-slitherer
       - livesys-scripts
       - slitherer
     x86_64:
       - anaconda-live
+      - anaconda-webui-opener-slitherer
       - livesys-scripts
       - slitherer
   labels:
