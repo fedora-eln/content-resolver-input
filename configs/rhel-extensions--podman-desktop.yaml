@@ -1,0 +1,14 @@
+document: feedback-pipeline-workload
+version: 1
+data:
+  name: Podman Desktop
+  description: Desktop user interface for Podman and other container engines
+  maintainer: rhel-sst-container-tools
+  packages: []
+  arch_packages:
+    aarch64:
+      - podman-desktop
+    x86_64:
+      - podman-desktop
+  labels:
+    - eln-extensions
