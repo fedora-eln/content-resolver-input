@@ -6,8 +6,5 @@ data:
   maintainer: cheeselee
   packages:
     - ioping
-  arch_packages:
-    x86_64:
-      - xe-guest-utilities-latest
   labels:
     - eln-extras
